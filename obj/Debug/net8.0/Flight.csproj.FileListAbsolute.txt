@@ -1,0 +1,15 @@
+D:\Flight\Flight\bin\Debug\net8.0\flightdata.csv
+D:\Flight\Flight\bin\Debug\net8.0\Flight.exe
+D:\Flight\Flight\bin\Debug\net8.0\Flight.deps.json
+D:\Flight\Flight\bin\Debug\net8.0\Flight.runtimeconfig.json
+D:\Flight\Flight\bin\Debug\net8.0\Flight.dll
+D:\Flight\Flight\bin\Debug\net8.0\Flight.pdb
+D:\Flight\Flight\obj\Debug\net8.0\Flight.GeneratedMSBuildEditorConfig.editorconfig
+D:\Flight\Flight\obj\Debug\net8.0\Flight.AssemblyInfoInputs.cache
+D:\Flight\Flight\obj\Debug\net8.0\Flight.AssemblyInfo.cs
+D:\Flight\Flight\obj\Debug\net8.0\Flight.csproj.CoreCompileInputs.cache
+D:\Flight\Flight\obj\Debug\net8.0\Flight.dll
+D:\Flight\Flight\obj\Debug\net8.0\refint\Flight.dll
+D:\Flight\Flight\obj\Debug\net8.0\Flight.pdb
+D:\Flight\Flight\obj\Debug\net8.0\Flight.genruntimeconfig.cache
+D:\Flight\Flight\obj\Debug\net8.0\ref\Flight.dll
